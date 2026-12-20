@@ -8,6 +8,8 @@
 
 Webcam head tracking for iRacing.
 
+Made by [Ethan Palosh](https://www.ethanpalosh.com). I built it for my own sim rig and open-sourced it.
+
 ## Install
 
 Download `OpenFOV-x.y.z-setup.exe` from
