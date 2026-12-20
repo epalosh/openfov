@@ -6,7 +6,7 @@
 [![Python: 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/downloads/)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue)](#install)
 
-Webcam head tracking for iRacing.
+Webcam head tracking for iRacing. Made by [Ethan Palosh](https://www.ethanpalosh.com). I built it for my own sim rig and open-sourced it.
 
 ## Install
 
