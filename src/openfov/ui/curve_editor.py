@@ -267,11 +267,14 @@ class CurveEditor(QWidget):
                 # insert helper places it sorted by x; find it again.
                 new_idx = self._index_under(pos)
                 self._drag_index = new_idx
-        elif event.button() == Qt.RightButton:
+        elif (
+            event.button() == Qt.RightButton
+            and idx is not None
+            and 0 < idx < len(self._curve.points) - 1
+        ):
             # Right-click on an interior anchor deletes it. Endpoints
             # can't be deleted; right-click on empty space does nothing.
-            if idx is not None and 0 < idx < len(self._curve.points) - 1:
-                self._remove_point(idx)
+            self._remove_point(idx)
 
     def mouseMoveEvent(self, event: QMouseEvent) -> None:
         if self._drag_index is None:
